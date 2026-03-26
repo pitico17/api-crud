@@ -39,4 +39,10 @@ def atualizar(id: int , texto: str):
             return True
     return False    
 
+#vai percorrer o bloco de notas e quando achar retorna a nota.
+@app.get("/notas{id}")
+def getbyid(id: int):
+    for nota in bloco_de_notas:
+        if nota.id == id:
+            return nota
 
